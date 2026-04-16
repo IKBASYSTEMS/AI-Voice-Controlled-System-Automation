@@ -1,0 +1,12 @@
+[
+  {
+    "id": "run_server",
+    "match_action": "run_server",
+    "match_target": "",
+    "description": "Run a local HTTP server on port 8000",
+    "argv": ["python", "-m", "http.server", "8000"],
+    "timeout_s": 5,
+    "response_on_success": "Started server (python -m http.server 8000).",
+    "response_on_failure": "Couldn't start the server."
+  }
+]
